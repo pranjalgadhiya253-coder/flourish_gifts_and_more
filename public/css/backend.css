@@ -1,0 +1,1023 @@
+body.body {
+    margin: 0px;
+    font-family: system-ui;
+}
+
+
+/*Start loader css*/
+#loader {
+  position: absolute;
+  top: 0px;
+  width: 100%;
+  height: 100vh;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: opacity 0.5s ease-out;
+}
+
+.circle-loader {
+  border: 5px solid rgba(0, 0, 0, 0.1);
+  border-top: 5px solid gray;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 1s linear infinite; /* One full rotation takes 1s */
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); } /* Completes one rotation in 1s */
+}
+
+/*End loader css*/
+/*start header css*/
+header {
+    width: 100%;
+    height: fit-content;
+    border-bottom: 1px solid #666666;
+    position: relative;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+.header div {
+    padding: 14px 0px;
+}
+.welcome-admin {
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 700;
+    text-align: center;
+    padding-top: 12px;
+    color: #666666;
+    margin-left: 20%;
+}
+.welcome-admin p {
+    margin-top: 13px;
+}
+.admin-account-section {
+    width: 12%;
+    display: flex;
+    text-align: center;
+    place-items: center;
+    height: 70px;
+}
+.admin-account-section div {
+    margin-top: 26px;
+    width: 90%;
+}
+.admin-profile-img {
+    width: 33%;
+    height: fit-content;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+.admin-profile-img img {
+    width: 100%;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.admin-profile-name {
+    width: 50%;
+    height: fit-content;
+    text-align: left;
+    font-size: 16px;
+    text-transform: capitalize;
+    font-weight: 600;
+}
+/*end header css*/
+
+/*start dashboard css*/
+.main-admin-palen-body{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+}
+/*start side navigation css*/
+.sidenev{
+    width: 19%;
+    height: 729px;
+    position: fixed;
+    background-color: #666666;
+    top: 0%;
+}
+.admin-panel-company-logo {
+    padding-right: 39px;
+    margin-bottom: 25%;
+    margin-top: 20%;
+}
+.admin-panel-company-logo img {
+    width: 100%;
+    height: 75px;
+}
+div.sidenav {
+    height: 551px;
+    overflow-y: auto;  /* Enables vertical scrolling */
+    overflow-x: hidden; /* Hides horizontal scrollbar */
+    scrollbar-width: thin; /* For Firefox */
+    scrollbar-color: #888 #f1f1f1;
+}
+.sidenav ul {
+    width: 100%;
+    list-style: none;
+    padding: 0px;
+}
+.sidenav ul li {
+    display: flex;
+    width: 100%;
+    margin-bottom: 9%;
+    height: 50px;
+    padding-left: 11%;
+}
+.sidenav ul li:nth-of-type(5){
+    margin-bottom: 4%;
+}
+.sidenav ul li:nth-of-type(6){
+    padding-bottom: 5%;
+}
+.sidenav ul li:hover{
+    background: rgba(255, 255, 255, 0.08);
+    border-left: 4px solid white;
+}
+.sidenav ul li a {
+    display: flex;
+    color: gainsboro;
+    font-size: 18px;
+    place-items: center;
+    text-decoration: none;
+}
+.sidenav #tag {
+    margin-right: 26px;
+}
+.sidenav .menu_list {
+    margin: 0px;
+}
+.sidenav form {
+    padding-top: 13px;
+}
+.sidenav i#logout_tag {
+    color: gainsboro;
+    font-size: 18px;
+    margin-right: 18px;
+    margin-left: 4px;
+}
+button.menu_logout_button {
+    background: transparent;
+    border: none;
+    font-size: 18px;
+    color: gainsboro;
+}
+.collections-categories{
+    width: 100%;
+    height: fit-content;
+}
+.admin-categorie-option a {
+    display: flex;
+    text-decoration: none !important;
+    color: gainsboro;
+    font-size: 15px;
+    padding-top: 5px;
+}
+.collections-categories i{
+    margin-right: 4%;
+    color: gainsboro;
+}
+.collections-categories p {
+    color: gainsboro;
+    margin-left: 2%;
+}
+.admin-categorie-option{
+    width: 100%;
+}
+#panel {
+    padding-left: 13%;
+    margin-top: -5px;
+    margin-bottom: 3%;
+    display: none;
+}
+#sub_menupanel {
+    padding-left: 13%;
+    margin-top: -5px;
+    display: none;
+}
+.collections-categories div:hover{
+    background: rgba(255, 255, 255, 0.08);
+    border-left: 4px solid white;
+}
+/*end side navigation css*/
+
+/*start main body css*/
+.main-body{
+    width: 100%;
+    height: fit-content;
+    place-items: center;
+}
+/*Start upper section css*/
+.upper-section {
+    width: 80%;
+    margin-left: 18%;
+    height: 41px;
+    margin-top: 1.5%;
+    position: relative;
+}
+button.addnew {
+    font-size: 15px;
+    padding: 0px 9px;
+    height: 41px;
+    background: #91ccbe;
+    color: white;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    margin: 0px 15px;
+    width: 11%;
+    cursor: pointer;
+}
+i.fa-solid.fa-plus {
+    margin-right: 7px;
+}
+input.admin-search {
+    height: 34px;
+    width: 22%;
+    padding-left: 30px;
+    margin-top: 2px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: lightgray;
+    border-image: initial;
+    border-radius: 5px;
+    margin-left: 63%;
+    color: #666666;
+    font-size: 16px;
+}
+i#admin-search_icon {
+    position: absolute;
+    left: 950px;
+    top: 13px;
+    color: darkgray;
+}
+.usercount_contacts{
+    width: 80%;
+    height: fit-content;
+    margin-left: 19%;
+    margin-top: 1%;
+    display: flex;
+    justify-content: space-around;
+}
+.usercount_contacts .users_count,
+.usercount_contacts .contacts_messages {
+    width: 37%;
+    height: 131px;
+    place-content: center;
+    text-align: center;
+    border-radius: 5px;
+    margin: 3% 0px;
+}
+.users_count{
+    display: flex;
+    background: linear-gradient(23deg, lightblue, steelblue);
+    color: white;
+}
+.users_count_icon {
+    width: 35%;
+    place-content: center;
+    font-size: 72px;
+    margin-top: 2%;
+}
+.users_count_numbers{
+    width: 65%;
+    place-content: center;
+}
+.users_count_numbers h3 {
+    margin: 0px;
+    font-size: 35px;
+    margin-bottom: 4%;
+    font-weight: 700;
+}
+.users_count_numbers p {
+    margin: 0px;
+    font-size: 22px;
+    font-weight: bolder;
+}
+.contacts_messages {
+    background: linear-gradient(23deg, burlywood, sandybrown);
+}
+.contacts_messages a {
+    text-decoration: none !important;
+    color: white !important;
+    font-size: 30px;
+    font-weight: 700;
+}
+a#contactus_path {
+    margin-left: 251px;
+}
+/*end upper section css*/
+
+/*Start crud table css*/
+.crud-table {
+    width: 78%;
+    margin-left: 18.5%;
+    height: fit-content;
+    margin-top: 1.5%;
+}
+.crud-table thead{
+    background: black;
+    color: white;
+}
+.btn-danger {
+    margin-left: 4%;
+}
+td.options button {
+    width: fit-content;
+}
+td img {
+    width: 47%;
+    height: 37px;
+}
+tbody {
+    font-size: larger;
+}
+.myTable_tr{
+    position: relative;
+}
+.addpopularproduct {
+    position: absolute;
+    width: 4%;
+    top: 8px;
+    right: 3%;
+}
+form.addpopularproduct button {
+    height: 35px;
+    font-size: 23px;
+    padding: 0px;
+    margin: 0px;
+    width: 83%;
+    color: rgb(236, 223, 67);
+    background: white;
+    border: 1px solid black;
+    border-radius: 50%;
+}
+form.addpopularproduct button:hover{
+    background: rgb(236, 223, 67);
+    color: white;
+}
+.payment-status-option {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: stretch;
+}
+button.delete-orders {
+    background: transparent;
+    border: none;
+    font-size: 21px;
+}
+/*end crud table css*/
+/*end main body css*/
+/*end dashboard css*/
+
+/*start add new product form css*/
+.main-add-form-frame {
+    width: 81%;
+    margin-left: 19%;
+}
+.page_path {
+    width: 100%;
+    border-bottom: 2px solid #ebebec;
+    color: #666666;
+    height: fit-content;
+    font-size: 16px;
+    padding-top: 9px;
+    padding-left: 13px;
+}
+.page_path a {
+    text-decoration: none;
+    color: #666666;
+}
+i.fa-solid.fa-angle-right {
+    margin: 0px 3px;
+}
+
+/*start add new product form css*/
+.add-new-product {
+    width: 100%;
+    height: fit-content;
+    padding-top: 4%;
+    padding-left: 4%;
+    position: relative;
+}
+form.add-new-product h2 {
+    text-align: center;
+    font-weight: 700;
+    font-size: 37px;
+    margin: 0px;
+    margin-bottom: 4%;
+}
+form.add-new-product input {
+    width: 50%;
+    height: 40px;
+    border: 2px solid lightgrey;
+    font-size: 18px;
+    color: #666666;
+    margin-bottom: 26px;
+    padding-left: 6px;
+}
+form.add-new-product p {
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 5px;
+    color: black;
+}
+form.add-new-product input[type="file"] {
+    padding-top: 4px;
+}
+.new-product-textarea {
+    width: 93%;
+    height: fit-content;
+    display: grid; 
+}
+.new-product-textarea textarea{
+    border: 2px solid lightgrey; 
+    color: #666666;
+    height: 120px;
+    margin-bottom: 26px;
+}
+input#blog_title {
+    width: 100%;
+}
+.new-product-extra{
+    width: 96%;
+    height: fit-content;
+    display: flex;
+}
+.inputs{
+    width: 50%;
+    height: fit-content;
+}
+input#extra-input {
+    width: 94%;
+}
+#imageContainer {
+    width: 32%;
+    height: fit-content;
+    border: 1px solid lightgrey;
+    position: absolute;
+    top: 13%;
+    right: 7%;
+}
+#selectedImage{
+    width: 100%;
+    height: 328px;
+    object-fit: cover;
+}
+input#new-product-button {
+    width: 13%;
+    height: 53px;
+    background: #666666;
+    border: 3px solid #666666;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+    margin-top: 3%;
+}
+input#new-product-button:hover{
+    border: 3px solid darkgray;
+}
+.add-new-product div#autor,
+.add-new-product div#upload_date,
+.add-new-product div#upload_day,
+.add-new-product div#name,
+.add-new-product div#price,
+.add-new-product div#categories {
+    width: 50%;
+}
+.inputs div#tags,
+.inputs div#brand,
+.inputs div#material,
+.inputs div#closure {
+    width: 94%;
+}
+input#pieces_in_stock {
+    width: 93%;
+}
+/*end add new product form css*/
+
+/*Start register form*/
+.register-main {
+    height: 720px;
+    width: 100%;
+    background-color: #ecdf4366;
+    justify-items: center;
+    padding-top: 0.5%;
+}
+.register-main .form {
+    border: 1px solid transparent;
+    width: 70%;
+    height: auto;
+    display: flex;
+    border-radius: 8px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    margin-top: 3%;
+}
+.register-main .form-img {
+    border: 1px solid transparent;
+    width: 39%;
+    height: 624px;
+    position: relative;
+    background-color: white;
+    border-radius: 8px 0px 0px 8px;
+    justify-content: center;
+    text-align: center;
+}
+.register-main .regis-form{
+    border: 1px solid transparent;
+    width: 61%;
+    height: 624px;
+    position: relative;
+    background: white;
+    justify-items: center;
+    border-radius: 0px 8px 8px 0px;
+    padding-top: 8px;
+}
+/*Start form*/
+.register-main img.bg {
+    width: 93%;
+    height: 610px;
+    object-fit: cover;
+    margin-top: 8px;
+    border-radius: 8px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+.register-main .title {
+    border: 1px solid transparent;
+    width: 87%;
+    height: auto;
+    margin-right: 15px;
+    text-align: center;
+}
+div#login-title {
+    margin-top: 20%;
+}
+.register-main h2 {
+    color: #233255;
+    font-size: 39px;
+    margin-bottom: 0px;
+    font-weight: 700;
+    font-family: system-ui;
+    margin-top: 25px;
+}
+.register-main .title p {
+    font-weight: 700;
+    margin-bottom: 0px;
+    font-size: 15px;
+    margin-top: 20px;
+}
+.regis-form .title a{
+    text-decoration: none;
+    color: #f6ad2b;
+}
+.regis-form-border{
+    width: 97%;
+    height: 610px;
+    margin-top: 10px;
+}
+.register-main form{
+    border: 1px solid transparent;
+    height: auto;
+    padding-left: 14px;
+    margin-top: 50px;
+    width: 85%;
+}
+.register-main input {
+    display: inline-grid;
+    margin: 10px 12px;
+    width: 87.2%;
+    border: 2px solid #DFDFDF;
+    height: 41px;
+    border-radius: 4px;
+    padding-left: 6px;
+    margin-bottom: 16px;
+}
+.register-main input:nth-of-type(2){
+    width: 40%;
+}
+.register-main input:nth-of-type(3){
+    width: 41%;
+}
+input#admin-input {
+    width: 84%;
+}
+.register-main ::placeholder{
+    color: darkgray;
+    font-size: 12px;
+}
+.register-main select {
+    margin-left: 76px;
+    width: 41%;
+    height: 35px;
+    margin-top: 10px;
+    border: 2px solid #DFDFDF;
+    border-radius: 4px;
+    color:darkgray;
+}
+.register-main label {
+    color: darkslategrey;
+    font-size: 16px;
+    font-weight: 500;
+}
+input.register-button {
+    background: #91ccbe;
+    width: 33%;
+    height: 46px;
+    border-radius: 26px;
+    border: navajowhite;
+    color: white;
+    margin-left: 29%;
+    margin-top: 4%;
+    cursor: pointer;
+    font-size: 16px;
+}
+.register-main i.fa-regular.fa-user {
+    width: 25px;
+    margin-left: -8px;
+    height: 0px;
+    font-size: 17px;
+}
+.register-main .alert.alert-danger {
+    font-size: 13px;
+    color: red;
+}
+/*End form*/
+.admin-profile-pic {
+    width: 100%;
+    height: 624px;
+    place-content: center;
+}
+.admin-profile-pic #selectedImage {
+    width: 95%;
+    height: 356px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-left: 5%;
+}
+.main-admin-register-form input#imageInput {
+    padding-top: 8px;
+}
+h2.admin-form-title {
+    margin-top: 10%;
+    margin-bottom: -3%;
+    font-size: 36px;
+}
+/*End register form*/
+/*Start admin profile page css*/
+.main-admin-profile-card {
+    width: 100%;
+    height: 100vh;
+    place-content: center;
+    background: #ddd;
+    place-items: center;
+}
+.profile-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 35%;
+    padding-top: 3%;
+    padding-bottom: 3%;
+}
+.profile-card img {
+    width: 75%;
+    height: 320px;
+    border-radius: 50%;
+    border: 3px solid #91ccbe;
+    object-fit: cover;
+}
+.profile-card h2 {
+    color: #666666;
+    margin-bottom: 6%;
+    font-weight: 600;
+}
+.profile-card p {
+    color: #666666;
+    margin: 10px 0;
+    font-size: 17px;
+}
+.adminprofile_logout_edit_button{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 6%;
+}
+.profile-card .edit-btn {
+    background: #ecdf43;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-size: 15px;
+    color: white;
+    font-weight: 700;
+}
+button.edit-btn i {
+    margin-right: 7px;
+}
+button.adminprofile_logout_button {
+    width: 115%;
+    background: #d9534f;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-size: 15px;
+    color: white;
+    font-weight: 700;
+}
+button.adminprofile_logout_button i {
+    margin-right: 7px;
+}
+/*End admin profile page css*/
+/*Start orders page css*/
+.orders-sections {
+    margin-left: 19%;
+    width: 67%;
+    height: fit-content;
+    place-items: center;
+}
+.orders-management-system-tables{
+    width: 100%;
+    height: fit-content; 
+}
+.main-tables-frame-section{
+    width: 100%;
+    height: fit-content;
+    place-items: center;
+    margin-bottom: 2%;
+}
+.orders-management-system-tables .main-tables-frame-section:nth-of-type(1){
+    margin-top: 2%;
+}
+.tables-frame {
+    background: lightgoldenrodyellow;
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: space-between;
+    padding: 11px 15px;
+    border-top: 2px solid #813d32;
+    border-bottom: 2px solid #813d32;
+    border-left: 2px solid #813d32;
+    border-right: 2px solid #813d32;
+    border-radius: 3px;
+}
+.tables-frame h3 {
+    font-size: 16px;
+    margin: 0px;
+    text-transform: uppercase;
+    font-weight: 600;
+    place-content: center;
+    color: #813d32;
+    width: 30%;
+}
+.tables-frame button {
+    place-content: center;
+    text-decoration: none;
+    color: white;
+    height: 34px;
+    width: 11%;
+    text-align: center;
+    background: #fdc441;
+    font-size: 14px;
+    border-radius: 3px;
+    border: none;
+}
+.tables-frame p {
+    place-content: center;
+    color: #813d32;
+    margin: 0px;
+    font-weight: 600;
+    font-size: 16px;
+}
+.admin-report-section {
+    width: 100%;
+    height: fit-content;
+    background: lightgoldenrodyellow;
+    display: none;
+}
+.admin-report-section form {
+    width: 100%;
+    height: fit-content;
+}
+.admin-report-section-inputs {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+}
+.admin-report-section-inputs div {
+    width: 40%;
+    padding-left: 16px;
+}
+.admin-report-section-inputs div label {
+    color: #813d32;
+    font-size: 15px;
+    text-transform: uppercase;
+    margin: 19px 0px;
+}
+.admin-report-section-inputs div input {
+    width: 83%;
+    height: 36px;
+    border-radius: 3px;
+    border: 1px solid;
+    padding-left: 6px;
+    background: ivory;
+}
+.admin-report-section form button {
+    margin-top: 30px;
+    margin-left: 16px;
+    height: 43px;
+    width: 18%;
+    margin-bottom: 30px;
+    background: #ef852f;
+    border: none;
+    border-radius: 3px;
+    font-size: 15px;
+    color: white;
+    text-transform: math-auto;
+    font-weight: bold;
+}
+/*End orders page css*/
+/*Start assign courier form page css*/
+.assign-courier-section {
+    width: 100%;
+    height: fit-content;
+    justify-items: anchor-center;
+}
+.courier-assign-info-section,
+.update-courier-details-section,
+.update-courier-tracking-section,
+.assign-delivery-boy-section,
+.send-otp{
+    width: 80%;
+    height: fit-content;
+    border-radius: 9px;
+    margin: 2% 0%;
+    padding: 2%;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+}
+.assign-courier-section h2 {
+    font-weight: 800;
+    margin: 12px 0px;
+}
+.assign-courier-section hr {
+    margin: 0px;
+    height: 1px;
+    background: lightgray;
+    margin-bottom: 3px;
+}
+.assign-order-info {
+    margin-top: 1%;
+    padding-left: 2%;
+}
+.assign-order-info p {
+    font-size: 17px;
+    margin-top: 14px;
+}
+.return-title {
+    display: flex;
+    font-size: 15px;
+    color: white;
+    width: 61%;
+    text-align: center;
+    height: fit-content;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+.return-title p {
+    background: orangered;
+    width: 27%;
+    height: 42px;
+    place-content: center;
+    border-radius: 4px;
+}
+.courier-return-reason-section {
+    margin: 2% 0%;
+    padding-left: 2%;
+}
+.return-title p i {
+    margin-right: 8px;
+}
+p.courier-return-reason {
+    color: orangered;
+    font-weight: 700;
+}
+.update-courier-details-section form {
+    padding-left: 2%;
+}
+.form-group label {
+    font-size: 16px;
+    margin-right: 16px;
+}
+.form-group input {
+    width: 23%;
+    height: 33px;
+    font-size: 16px;
+    text-transform: capitalize;
+}
+.form-group {
+    margin-bottom: 15px;
+    margin-top: 24px;
+}
+label.courier-name-input {
+    margin-right: 88px;
+}
+button#update-assign-courier {
+    width: 17%;
+    height: 46px;
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 23px;
+}
+.update-courier-tracking-section form {
+    margin-left: 2%;
+}
+.update-courier-tracking-section label {
+    margin-right: 8%;
+}
+.update-courier-tracking-section select {
+    width: 17%;
+    text-align: center;
+    font-size: 16px;
+    height: 30px;
+}
+.update-courier-tracking-section button {
+    width: 17%;
+    height: 46px;
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 23px;
+    background: #5cb85c;
+}
+.assign-delivery-boy-section form{
+    margin-left: 2%;
+}
+.assign-delivery-boy-section select {
+    width: 50%;
+    font-size: 16px;
+    height: 37px;
+    margin: 9px 0px;
+}
+.assign-delivery-boy-section button {
+    width: 21%;
+    height: 46px;
+    font-size: 15px;
+    background: #5cb85c;
+    text-transform: uppercase;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 23px;
+}
+.send-otp{
+    padding: 0px;
+}
+form.send-otp button {
+    width: 100%;
+    height: 47px;
+    font-size: 22px;
+    background: #ecdf43;
+    border: none;
+}
+/*End assign courier form page css*/
+.custom-name-title{
+    display: none;
+}
+.add-custom-name {
+    display: flex;
+    width: 52%;
+    height: 30px;
+    margin-bottom: 2%;
+    border: 2px solid lightgray;
+    border-radius: 5px;
+}
+.custom-name-title p{
+    color: black;
+}
+p.custom-name-div {
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: 3px;
+}
+.cart-custom-name {
+    height: 55px;
+}
